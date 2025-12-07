@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Bài 1: Tính tiền lương nhân viên</h2>
+
+    <label>Số ngày làm:</label>
+    <input id="soNgay" type="number" placeholder="Nhập số ngày làm">
+
+    <button id="btnTinh">Tính lương</button>
+
+    <h3>Kết quả:</h3>
+    <p id="ketQua"></p>
+
+    <h2>Bài 2: Tính giá trị trung bình của 5 số</h2>
+
+    <label>Số thứ 1:</label>
+    <input id="so1" type="number"><br>
+    <label>Số thứ 2:</label>
+    <input id="so2" type="number"><br>
+    <label>Số thứ 3:</label>
+    <input id="so3" type="number"><br>
+    <label>Số thứ 4:</label>
+    <input id="so4" type="number"><br>
+    <label>Số thứ 5:</label>
+    <input id="so5" type="number"><br><br>
+
+    <button id="btnAverage">Tính giá trị trung bình</button>
+    <p id="ketQua2"></p>
+
+    <!-- Bài 3: Quy đổi tiền -->
+    <h2>Bài 3: Quy đổi USD sang VND</h2>
+    <input type="number" id="usdInput" placeholder="Nhập số USD">
+    <button onclick="tinhQuyDoi()">Quy đổi</button>
+    <p id="kqQuyDoi"></p>
+
+    <!-- Bài 4: Tính diện tích, chu vi HCN -->
+    <h2>Bài 4: Tính diện tích & chu vi HCN</h2>
+    <input type="number" id="chieuDai" placeholder="Nhập chiều dài">
+    <input type="number" id="chieuRong" placeholder="Nhập chiều rộng">
+    <button onclick="tinhHCN()">Tính</button>
+    <p id="kqHCN"></p>
+
+    <!-- Bài 5: Tính tổng 2 ký số -->
+    <h2>Bài 5: Tính tổng 2 ký số</h2>
+    <input type="number" id="so2ChuSo" placeholder="Nhập số có 2 chữ số">
+    <button onclick="tong2KySo()">Tính tổng</button>
+    <p id="kq2KySo"></p>
+
+    <script src="bt1.js"></script>
+    <script src="bt2.js"></script>
+    <script src="bt3.js"></script>
+    <script src="bt4.js"></script>
+    <script src="bt5.js"></script>
+</body>
+
+</html>
